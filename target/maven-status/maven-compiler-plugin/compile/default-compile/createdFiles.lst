@@ -1,0 +1,5 @@
+com\bookstore\entity\Book.class
+com\bookstore\service\BookService.class
+com\bookstore\controller\BookController.class
+com\bookstore\BookstoreManagementApplication.class
+com\bookstore\repository\BookRepository.class
